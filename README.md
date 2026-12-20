@@ -51,3 +51,13 @@ python scripts/build_short.py --manifest assets/manifest.example.json --out out/
 - **成片规格**：1080×1920 / 24fps / H.264 High / AAC 192k 48k 立体声；两遍 loudnorm 到 -14 LUFS / TP -1 dBFS。
 - **零文字零配音**：片内不出现任何文字，故事靠画面、配乐、音效推进。
 - **版权留档**：提示词、参考图、首帧、片段、manifest、构建日志、成片全部保留。
+
+
+## P1《盘古开天辟地》· 4K 60 秒成片（2026-12）
+
+- 成片下载：[pangu-ep01-4k.mp4](https://github.com/factoryforxps/myth-hero-3d-video/releases/download/p1-4k/pangu-ep01-4k.mp4)
+- Release 页：https://github.com/factoryforxps/myth-hero-3d-video/releases/tag/p1-4k
+- 规格：3840×2160 / 24fps / 60.0 秒 / 2.39:1 遮幅 / H.264 / -14.2 LUFS；HEVC 母版与完整构建日志见 `episodes/pangu/ep01/build-log.json`。
+- 文案：宇宙大爆炸纪录片版，10 句短句，中文纪录片男声旁白 + 中英双语字幕；已按科学考据把“38万年”归位为宇宙透明节点，不再与地球生命混淆。
+- 配套文件：`episodes/pangu/ep01/`（缩略图、构建日志、配音脚本、成片脚本、manifest）。
+- 备注：第 10 镜因 VideoGen 额度耗尽，改用已通过的 4K 静帧缓慢推近，配乐沿用第 9 镜。
