@@ -1,0 +1,10 @@
+{
+  "name": "ep-example-pangu",
+  "target_lufs": -14.0,
+  "tp": -1.0,
+  "lra": 9.0,
+  "shots": [
+    {"story": 1, "clip": "01-pangu-chaos.mp4", "start": 0.0,  "dur": 4.6, "lufs": -14.6},
+    {"story": 1, "clip": "01-pangu-hua.mp4",   "start": 0.05, "dur": 4.7, "lufs": -14.6}
+  ]
+}
